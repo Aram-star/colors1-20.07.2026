@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.text{
+    background-color: rgb(149, 0, 255);
+    color: #f00;
+}
+ .text {
+    background-color: brown;
+}
+
+#text-3 {
+    background-color: bisque;
+    color:red;
+}
+
+.some-text{
+    color: blueviolet;
+}
+
+h1 {
+    color: rgb(41, 26, 172);
+}
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(150, 95, 95);
+    margin: 10px;
+}
+.box-3{
+    text-align: center;
+}
+
+#box{
+    font-size: 30px;
+}
+.color-red{
+    background-color: red;
+} */
